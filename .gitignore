@@ -1,0 +1,8 @@
+.git/
+.vscode/
+frontend/node_modules/
+backend/bin/
+backend/obj/
+.DS_Store
+*.log
+.env
